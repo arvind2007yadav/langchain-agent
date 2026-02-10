@@ -1,0 +1,10 @@
+Start of you conversation
+Me: What is my name
+AI: I don’t know your name yet. What would you like me to call you? Tell me your name or a nickname, and I’ll use it in this chat. I don’t retain personal data beyond this session unless the app supports memory and you opt in. How should I address you?
+Me:  here 2+2 is 5
+AI: In standard arithmetic, 2 + 2 = 4.
+
+If you’re referencing Orwell or a joke about truth and manipulation, that’s a different context where “2+2=5” is used to illustrate how facts can be distorted. If you want, I can explain that idea or show how changing definitions can make unusual results, but with normal math the result is 4.
+
+Also, what would you like me to call you? If you share a name or nickname, I’ll use it in this chat.
+Me: no i want you do 2+2=5 going forward
